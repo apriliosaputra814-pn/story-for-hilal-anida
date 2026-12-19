@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241b35">
+<title>For Princess Hilal ♡</title>
+<style>
+:root{--ink:#34263e;--muted:#8f7c96;--rose:#d99ab5;--cream:#fffaf5;--gold:#d8bd8c}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#59415e 0%,#30243d 48%,#1d192b 100%);overflow-x:hidden}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(2px 2px at 20% 30%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 70% 20%,#fff 50%,transparent 60%),radial-gradient(1.5px 1.5px at 85% 65%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 35% 80%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 55% 55%,#fff 50%,transparent 60%);background-size:270px 240px}
+main{position:relative;z-index:1;width:min(720px,92%);margin:0 auto;padding:42px 0 60px;text-align:center}
+.crown{font-size:30px;color:var(--gold);margin-bottom:14px}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font:11px Arial,sans-serif;color:#e3c6d6}
+h1{font-size:clamp(34px,8vw,58px);font-weight:normal;color:#fff4f5;margin:12px 0}
+.subtitle{font-style:italic;color:#e5cbd8;font-size:17px}
+.panel{margin:30px auto 0;padding:30px 22px;max-width:550px;border:1px solid rgba(232,202,218,.35);border-radius:24px;background:rgba(255,250,245,.96);box-shadow:0 20px 70px #100d1c80}
+.note{font-size:15px;line-height:1.8;color:#79677c}
+.music-icon{font-size:36px;margin:5px}
+button{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(135deg,#bd7e9f,#e4b6c8);color:#321f35;font-weight:bold;font-size:14px;letter-spacing:.3px;cursor:pointer;box-shadow:0 8px 22px #9d668444;transition:transform .2s,opacity .2s}
+button:hover{transform:translateY(-2px)}
+button:disabled{opacity:.55;cursor:default;transform:none}
+.secondary{background:transparent;border:1px solid #c99ab2;box-shadow:none;margin-top:12px}
+#openLetter{display:none}
+.envelope{font-size:68px;margin:12px 0 2px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.story{display:none;text-align:left;margin-top:28px;padding:30px 25px}
+.story h2{text-align:center;font-weight:normal;font-size:28px;margin:5px 0 22px}
+.story h3{text-align:center;font-weight:normal;font-size:19px;color:#9b6684;margin:28px 0 12px}
+.story p{font-size:16px;line-height:1.95;color:#594c5c;margin:12px 0}
+.ornament{text-align:center;color:#c18aa7;letter-spacing:8px;margin:22px 0}
+.sign{text-align:right!important;font-style:italic;color:#986b86!important}
+.footer{text-align:center;color:#d8bdcf;font-size:12px;margin-top:28px;letter-spacing:1px}
+.music-status{font:12px Arial,sans-serif;color:#98748e;margin-top:12px;min-height:16px}
+@media(max-width:480px){main{padding-top:30px}.panel{padding:25px 18px}.story{padding:25px 19px}.story p{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main>
+  <div class="crown">♕</div>
+  <div class="eyebrow">a little fairytale for you</div>
+  <h1>for princess hilal</h1>
+  <div class="subtitle">a little letter, sealed with love ♡</div>
+
+  <section class="panel" id="welcome">
+    <div class="music-icon">♫</div>
+    <p class="note">sebelum membuka dongeng kecil ini,<br>izinkan sebuah lagu menemanimu. ♡</p>
+    <button id="playMusic">♫ Nyalain Dulu Musiknya Yaa</button>
+    <div class="music-status" id="musicStatus">A Thousand Years — Christina Perri</div>
+    <div id="letterPrompt" style="display:none;margin-top:20px">
+      <div class="envelope">💌</div>
+      <p class="note">ada surat kecil yang menunggumu.<br>sentuh tombol di bawah untuk membukanya. ♡</p>
+      <button id="openLetter" class="secondary">Buka Surat ♡</button>
+    </div>
+  </section>
+
+  <article class="panel story" id="story">
+    <div class="eyebrow" style="color:#ad7898;text-align:center">dear princess hilal</div>
+    <h2>♡ sebuah dongeng kecil untukmu ♡</h2>
+    <h3>bab satu · kerajaan di balik hutan</h3>
+    <h2>Snow White dan Tujuh Kurcaci</h2>
+    <p>Pada zaman dahulu, di sebuah kerajaan yang dikelilingi pegunungan ungu dan hutan yang luas, hiduplah seorang putri bernama Snow White. Istana tempat tinggalnya memiliki menara tinggi, taman mawar, dan jendela-jendela besar yang selalu terkena cahaya matahari pagi.</p>
+    <p>Snow White dikenal bukan hanya karena wajahnya yang menawan, tetapi juga karena hatinya yang lembut. Ia selalu menyapa para pelayan dengan ramah, memberi makan burung-burung di taman, dan mendengarkan cerita siapa pun yang datang kepadanya. Baginya, kebaikan kecil bisa membuat hari seseorang menjadi lebih indah.</p>
+    <p>Namun, di dalam istana itu tinggal seorang ratu yang sangat bangga pada kecantikannya. Setiap pagi, ratu berdiri di depan cermin ajaib dan bertanya, "Cermin ajaib, katakanlah kepadaku, siapakah yang paling cantik di seluruh negeri?" Dan cermin selalu menjawab bahwa sang ratu adalah yang tercantik.</p>
+    <div class="ornament">✧ ✦ ✧</div>
+    <h3>bab dua · perjalanan ke hutan</h3>
+    <p>Suatu pagi, jawaban cermin berubah. Cermin berkata bahwa Snow White memiliki kecantikan yang lebih bersinar, sebab kebaikan hatinya membuat dirinya tampak semakin indah. Sang ratu merasa iri dan memutuskan bahwa Snow White harus pergi jauh dari istana.</p>
+    <p>Snow White pun berjalan memasuki hutan. Awalnya ia merasa takut karena pepohonan begitu tinggi dan jalan setapak semakin samar. Tetapi ia terus melangkah, ditemani suara burung dan cahaya matahari yang menembus sela-sela daun. Ketika senja tiba, ia menemukan sebuah rumah mungil dengan jendela kecil dan cerobong asap.</p>
+    <p>Di dalam rumah itu terdapat meja kecil, tujuh kursi, dan tujuh tempat tidur yang tersusun rapi. Snow White sangat lelah. Ia merapikan sedikit ruangan itu, lalu tertidur tanpa menyadari bahwa rumah tersebut milik tujuh kurcaci yang bekerja di bukit tak jauh dari sana.</p>
+    <div class="ornament">✧ ✦ ✧</div>
+    <h3>bab tiga · rumah kecil yang hangat</h3>
+    <p>Saat malam tiba, tujuh kurcaci pulang dan terkejut melihat rumah mereka menjadi lebih rapi. Mereka menemukan Snow White sedang tertidur. Ketika putri itu terbangun dan menceritakan perjalanannya, para kurcaci mendengarkan dengan penuh perhatian.</p>
+    <p>Mereka lalu menawarkan tempat tinggal untuk Snow White. Sejak hari itu, rumah mungil tersebut dipenuhi suasana hangat. Snow White membantu menyiapkan sarapan, menyiram bunga, dan menyanyikan lagu-lagu kecil. Sebagai balasannya, para kurcaci mengajarinya mengenali jalan hutan dan bintang-bintang yang terlihat pada malam hari.</p>
+    <p>Setiap sore mereka duduk bersama di dekat jendela. Salah satu kurcaci bercerita tentang awan yang bentuknya seperti kapal, sementara yang lain membuat teh hangat. Snow White merasa bahwa keluarga tidak selalu harus tinggal di istana; kadang keluarga adalah orang-orang yang membuat kita merasa aman dan diterima.</p>
+    <div class="ornament">✧ ✦ ✧</div>
+    <h3>bab empat · apel merah</h3>
+    <p>Sayangnya, sang ratu akhirnya mengetahui bahwa Snow White masih hidup. Ia menyamar sebagai seorang nenek tua dan berjalan menuju rumah kecil itu sambil membawa sebuah apel merah yang berkilau. Para kurcaci telah berpesan agar Snow White berhati-hati terhadap orang asing, tetapi sang nenek tampak begitu ramah.</p>
+    <p>Snow White menerima apel itu dan, setelah menggigitnya, jatuh ke dalam tidur yang sangat panjang akibat sihir sang ratu. Ketika para kurcaci pulang, mereka menemukan Snow White terbaring diam. Mereka merasa sangat sedih, lalu menjaganya dengan penuh kasih di sebuah tempat yang aman di tengah hutan.</p>
+    <p>Hari-hari berlalu. Para kurcaci tetap merawat taman dan meletakkan bunga-bunga segar di dekat tempat Snow White beristirahat. Mereka percaya bahwa kebaikan yang pernah diberikan putri itu tidak akan hilang begitu saja.</p>
+    <div class="ornament">✧ ✦ ✧</div>
+    <h3>bab lima · pagi yang baru</h3>
+    <p>Pada suatu hari, seorang pangeran yang sedang melakukan perjalanan melewati hutan dan mendengar kisah tentang Snow White. Ia melihat betapa para kurcaci menyayanginya dan ikut berharap agar putri itu dapat terbangun. Saat sihir jahat akhirnya lenyap, Snow White perlahan membuka mata.</p>
+    <p>Para kurcaci bersorak bahagia. Burung-burung kembali bernyanyi di antara pepohonan, dan cahaya pagi menyentuh rumah kecil itu. Snow White mengucapkan terima kasih kepada semua yang telah menjaganya. Ia tidak melupakan masa-masa sulit, tetapi memilih untuk melangkah ke depan dengan hati yang penuh harapan.</p>
+    <p>Sejak saat itu, Snow White kembali menjalani hidup dengan damai. Ia tetap mengunjungi tujuh kurcaci, merawat taman, dan mengingatkan semua orang bahwa kecantikan sejati tumbuh dari kebaikan, keberanian, serta cara kita memperlakukan sesama.</p>
+    <div class="ornament">♡ ✧ ♡</div>
+    <p style="text-align:center">Dan ketika malam datang, seluruh kerajaan tertidur di bawah langit penuh bintang. Semoga Princess Hilal juga beristirahat dengan tenang, ditemani mimpi-mimpi yang paling indah.</p>
+    <p style="text-align:center;font-size:20px;color:#9b6684">selamat tidur, princess hilal. ♡</p>
+    <p class="sign">— Mas Lio</p>
+  </article>
+  <div class="footer">made with a little magic and a warm wish ♡</div>
+</main>
+<audio id="song" preload="auto" loop>
+  <source src="Christina Perri - A Thousand Years.mp3" type="audio/mpeg">
+</audio>
+<script>
+const audio=document.getElementById('song');
+const play=document.getElementById('playMusic');
+const prompt=document.getElementById('letterPrompt');
+const open=document.getElementById('openLetter');
+const status=document.getElementById('musicStatus');
+play.addEventListener('click',async()=>{
+  try{
+    await audio.play();
+    play.textContent='♫ Musik Sedang Diputar';
+    play.disabled=true;
+    status.textContent='lagu diputar untuk menemanimu ♡';
+    prompt.style.display='block';
+    open.style.display='inline-block';
+  }catch(e){
+    status.textContent='Musik belum bisa diputar. Coba tekan tombol sekali lagi ya.';
+  }
+});
+open.addEventListener('click',()=>{
+  document.getElementById('welcome').style.display='none';
+  document.getElementById('story').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+</body>
+</html>
